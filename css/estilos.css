@@ -1,0 +1,550 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #263238;
+    background-color: #F4F6F7;
+}
+
+.contenedor {
+    width: 1200px;
+    margin: 0 auto;
+    overflow: auto;
+}
+
+.encabezado-sitio {
+    background-color: #17202A;
+    color: white;
+    text-align: center;
+    padding: 28px 16px;
+}
+
+.contenido-encabezado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.encabezado-sitio h1 {
+    margin: 0;
+    font-size: 35px;
+}
+
+.encabezado-sitio p {
+    margin: 5px 0 0;
+}
+
+.navegacion-sitio {
+    background-color: #2E4053;
+}
+
+.enlaces-navegacion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 14px 0;
+}
+
+.enlaces-navegacion a {
+    color: white;
+    text-decoration: none;
+    padding: 6px;
+}
+
+.enlaces-navegacion a:hover {
+    color: #7DD3FC;
+    text-decoration: underline;
+}
+
+.contenido-principal {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 30px 0;
+}
+
+.contenido-principal section,
+.articulo,
+.datos-rapidos {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #D5D8DC;
+}
+
+.contenido-principal h2,
+.datos-rapidos h3 {
+    color: #00A8E8;
+    margin-top: 0;
+}
+
+.introduccion {
+    text-align: center;
+}
+
+.texto-introduccion {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.imagen-introduccion,
+.imagen-contenido,
+.video-contenido {
+    display: block;
+    width: 600px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+.imagen-introduccion {
+    width: 450px;
+}
+
+.distribucion-contenido {
+    display: flex;
+    gap: 25px;
+}
+
+.articulo {
+    flex: 2;
+}
+
+.datos-rapidos {
+    flex: 1;
+    border-left: 4px solid #00A8E8;
+}
+
+.articulo p:first-child {
+    margin-top: 0;
+}
+
+.articulo p:last-child {
+    margin-bottom: 0;
+}
+
+.datos-rapidos li,
+.caracteristicas li,
+.seccion-informacion li {
+    margin-bottom: 10px;
+}
+
+.enlaces-explorar {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.enlaces-explorar a {
+    background-color: #2E4053;
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+}
+
+.enlaces-explorar a:hover {
+    background-color: #00A8E8;
+}
+
+.pie-pagina {
+    background-color: #17202A;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+.contenido-pie {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contenido-pie p {
+    margin: 5px 0;
+}
+
+.pie-pagina a {
+    color: white;
+}
+
+.pie-pagina a:hover {
+    color: #7DD3FC;
+}
+
+/* Contenido de la página Blockchain */
+.seccion-informacion h2 {
+    color: #00A8E8;
+}
+
+.video-contenido {
+    background-color: #17202A;
+}
+
+.datos-rapidos a {
+    color: #087EAD;
+}
+
+.datos-rapidos a:hover {
+    color: #17202A;
+}
+
+/* Página de criptomonedas */
+.introduccion-criptomonedas .imagen-contenido {
+    width: 600px;
+}
+
+.titulo-criptomonedas {
+    text-align: center;
+    padding: 8px;
+}
+
+.titulo-criptomonedas h2 {
+    color: #00A8E8;
+}
+
+.tarjetas-criptomonedas {
+    display: flex;
+    gap: 25px;
+}
+
+.tarjeta-criptomoneda {
+    flex: 1;
+    background-color: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #D5D8DC;
+}
+
+.tarjeta-criptomoneda h3 {
+    color: #00A8E8;
+    text-align: center;
+}
+
+.tarjeta-criptomoneda img {
+    display: block;
+    width: 300px;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 8px;
+}
+
+.imagen-billetera {
+    width: 500px;
+}
+
+/* Página de aplicaciones */
+.introduccion-aplicaciones {
+    text-align: center;
+}
+
+.introduccion-aplicaciones .imagen-contenido {
+    width: 650px;
+}
+
+.titulo-aplicaciones {
+    text-align: center;
+}
+
+.titulo-aplicaciones h2 {
+    color: #00A8E8;
+}
+
+.tarjetas-aplicaciones {
+    display: flex;
+    gap: 25px;
+}
+
+.tarjeta-aplicacion {
+    flex: 1;
+    background-color: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #D5D8DC;
+}
+
+.tarjeta-aplicacion h3 {
+    color: #1ABC9C;
+    text-align: center;
+}
+
+.tarjeta-aplicacion img {
+    display: block;
+    width: 280px;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 8px;
+}
+
+.imagen-contratos {
+    width: 550px;
+}
+
+
+.seccion-audio {
+    text-align: center;
+}
+
+.seccion-audio audio {
+    display: block;
+    margin: 20px auto;
+}
+
+.panel-importancia {
+    border-left: 4px solid #1ABC9C;
+}
+
+/* Formulario de contacto */
+.introduccion-contacto {
+    text-align: center;
+    padding: 10px;
+}
+
+.introduccion-contacto h2,
+.seccion-explorar h2 {
+    color: #00A8E8;
+}
+
+.seccion-contacto {
+    display: flex;
+    justify-content: center;
+}
+
+.formulario-contacto {
+    width: 850px;
+    padding: 24px;
+    background-color: #F4F6F7;
+    border: 1px solid #D5D8DC;
+    border-radius: 10px;
+}
+
+.titulo-formulario {
+    margin: -24px -24px 24px;
+    padding: 16px;
+    text-align: center;
+    color: white;
+    background-color: #2E4053;
+}
+
+.fila-formulario {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 18px;
+    border: 0;
+}
+
+.etiqueta-campo,
+.fila-formulario legend {
+    width: 35%;
+    font-weight: bold;
+}
+
+.campo-formulario {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #AEB6BF;
+    border-radius: 5px;
+}
+
+.grupo-opciones {
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+}
+
+
+.etiqueta-opcion {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.fila-confirmacion {
+    padding-top: 8px;
+}
+
+.acciones-formulario {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 24px;
+}
+
+.boton-formulario {
+    padding: 11px 20px;
+    border: 0;
+    border-radius: 5px;
+    color: white;
+    background-color: #00A8E8;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-limpiar {
+    background-color: #2E4053;
+}
+
+.boton-formulario:hover {
+    background-color: #087EAD;
+}
+
+.boton-limpiar:hover {
+    background-color: #17202A;
+}
+
+.seccion-explorar {
+    text-align: center;
+    padding: 12px;
+}
+
+
+/* Diseño responsive para tablets y celulares */
+
+/* Tablets */
+@media (max-width: 900px) {
+
+    .contenedor {
+        width: 95%;
+    }
+
+    .distribucion-contenido {
+        flex-direction: column;
+    }
+
+    .tarjetas-criptomonedas {
+        flex-wrap: wrap;
+    }
+
+    .tarjeta-criptomoneda {
+        flex: 1 1 45%;
+    }
+
+    .tarjetas-aplicaciones {
+        flex-wrap: wrap;
+    }
+
+    .tarjeta-aplicacion {
+        flex: 1 1 45%;
+    }
+
+    .formulario-contacto {
+        width: 100%;
+    }
+
+    .imagen-introduccion,
+    .imagen-contenido,
+    .video-contenido,
+    .imagen-billetera,
+    .imagen-contratos {
+        max-width: 100%;
+    }
+}
+
+
+/* Celulares */
+@media (max-width: 600px) {
+
+    .contenedor {
+        width: 100%;
+        padding: 0 12px;
+    }
+
+    .encabezado-sitio h1 {
+        font-size: 26px;
+    }
+
+    .enlaces-navegacion {
+        flex-direction: column;
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .contenido-principal {
+        padding: 15px 0;
+        gap: 15px;
+    }
+
+    .contenido-principal section,
+    .articulo,
+    .datos-rapidos {
+        padding: 18px;
+    }
+
+    .distribucion-contenido {
+        flex-direction: column;
+    }
+
+    .tarjetas-criptomonedas {
+        flex-direction: column;
+    }
+
+    .tarjetas-aplicaciones {
+        flex-direction: column;
+    }
+
+    .tarjeta-criptomoneda,
+    .tarjeta-aplicacion {
+        width: 100%;
+    }
+
+    .imagen-introduccion,
+    .imagen-contenido,
+    .video-contenido,
+    .imagen-billetera,
+    .imagen-contratos,
+    .tarjeta-criptomoneda img,
+    .tarjeta-aplicacion img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .enlaces-explorar {
+        flex-direction: column;
+    }
+
+    .enlaces-explorar a {
+        display: block;
+    }
+
+    .formulario-contacto {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .titulo-formulario {
+        margin: -15px -15px 20px;
+    }
+
+    .fila-formulario {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding: 0;
+    }
+
+    .etiqueta-campo,
+    .fila-formulario legend {
+        width: 100%;
+    }
+
+    .campo-formulario {
+        width: 100%;
+    }
+
+    .acciones-formulario {
+        flex-direction: column;
+    }
+
+    .boton-formulario {
+        width: 100%;
+    }
+}
+
